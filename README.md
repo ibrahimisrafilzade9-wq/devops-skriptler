@@ -8,3 +8,9 @@ Repozitoriyadakı skriptlər:
 - `salam2.sh`
 - `serverler.sh`
 - `yedek.sh`
+- vaxt.sh
+- haqqimda.sh
+- fayl_info.sh
+- yedek.sh
+- serverler.sh
+- salam2.sh
